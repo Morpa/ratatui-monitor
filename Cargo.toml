@@ -1,0 +1,13 @@
+[package]
+name = "ratatui-monitor"
+version = "0.1.0"
+edition = "2024"
+description = "A terminal dashboard for CPU, memory, disks and processes, built with Ratatui"
+repository = "https://github.com/Morpa/ratatui-monitor"
+readme = "README.md"
+keywords = ["ratatui", "tui", "monitor", "system", "dashboard"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+ratatui = "0.30.2"
+sysinfo = "0.40.4"
